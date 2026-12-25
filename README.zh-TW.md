@@ -2,6 +2,10 @@
 
 [English](README.md) | **繁體中文**
 
+> **本 repo 已封存，不再更新**，內容停在 Polhem 1.6.0。Northwind 範例改在框架的 repo 維護：
+> [apps/Polhem.Northwind](https://github.com/polhem-dev/polhem/blob/main/apps/Polhem.Northwind/README.zh-TW.md)，
+> 並提供 Blazor 前端。不想安裝的話，可以直接開啟[線上 demo](https://polhem-northwind.onrender.com/)。
+
 [![Build CI](https://github.com/polhem-dev/polhem-northwind/actions/workflows/build-ci.yml/badge.svg)](https://github.com/polhem-dev/polhem-northwind/actions/workflows/build-ci.yml)
 
 一個示範範例 —— 經典的 **Northwind** 進銷存業務案例 —— 建構於 [Polhem](https://github.com/polhem-dev/polhem/blob/main/README.zh-TW.md) 框架之上（純以 NuGet 套件引用），展示如何以定義組裝出一套應用。它存在的目的，是把一個論點變得具體：
