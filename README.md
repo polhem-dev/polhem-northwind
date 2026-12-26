@@ -2,6 +2,12 @@
 
 **English** | [繁體中文](README.zh-TW.md)
 
+> **This repository is archived and no longer updated.** It stays on Polhem 1.6.0. The Northwind sample is maintained in
+> the framework's repository, at
+> [apps/Polhem.Northwind](https://github.com/polhem-dev/polhem/tree/main/apps/Polhem.Northwind), which also has the
+> Blazor front ends. To try it without installing anything, open the
+> [online demo](https://polhem-northwind.onrender.com/).
+
 [![Build CI](https://github.com/polhem-dev/polhem-northwind/actions/workflows/build-ci.yml/badge.svg)](https://github.com/polhem-dev/polhem-northwind/actions/workflows/build-ci.yml)
 
 A demonstration — the classic **Northwind** inventory business case — built on the [Polhem](https://github.com/polhem-dev/polhem) framework (consumed purely as NuGet packages) to show how an application is assembled from definitions. It exists to make one argument concrete:
